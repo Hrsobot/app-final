@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hobbies</title>
+    <link rel="stylesheet" href="{% static 'hobbies/stylo.css' %}">
+</head>
+<body>
+ <header class="navbar">
+  <div class="nav-logo"><span>Mis </span><span1>hobbies</span1></div>
+<div class="nav-links">
+  <a href="{% url 'menu:index' %}" class="nav-btn">Inicio</a>
+  <a href="{% url 'hobbies:index' %}" class="nav-btn">Hobbies</a>
+  <a href="{% url 'portafolio:index' %}#Contacto" class="nav-btn">Contacto</a>
+</div>
+</header>
+
+  <div class="contenedor">
+
+<div class="imagen">
+  <img src="{% static 'hobbies/img/hombre-de-negocios-thinking-sobre-aficiones-de-la-palabra-45075831.webp' %}">
+</div>
+    <div class="caja">
+    <h1><span>Mis </span> hobbies</h1>
+    <p>Tengo 18 años, estudio programación y fuera del código me apasionan
+  tres mundos: las motos, la música y los videojuegos. La Honda CB600F
+  Hornet representa para mí la libertad y la adrenalina. La música es mi
+  escape diario. Y los videojuegos, mi forma de pensar, estrategizar y
+  divertirme. Bienvenido a mi espacio.</p>
+</div>
+</div>
+
+  <div class="contenido">
+    <h2>¿Qué encontrarás aquí?</h2> <br>
+  <div class="seccion-amarilla">
+    <div class="seccion-texto">
+      <h2>Tres mundos, una pasión</h2>
+      <p>Entre líneas de código y tiempo libre,<br> me mueven tres cosas: la velocidad de una moto, <br>las notas de la música
+        y la emoción de un buen videojuego.</p>
+    </div>
+    <img src="{% static 'hobbies/img/hobby-banner.jpg' %}">
+  </div>
+
+  <div class="tarjetas">
+    <h2><span>Mis </span> hobbies</h2>
+    <div class="grid">
+      <div class="tarjeta">
+  <img src="{% static 'hobbies/img/83726a7fbbc7100c6714718f89726e1b.jpg' %}" alt="Motos">
+  <h3>Motos</h3>
+  <p>La Honda CB600F Hornet es una icónica motocicleta naked deportiva, fabricada entre 1998 y 2013 (con rumores de regreso), reconocida por su agilidad, fiabilidad y motor derivado de la CBR600. Equipada con un motor de cuatro cilindros de 599 cc, entrega una potencia cercana a los 100 CV, convirtiéndola en una máquina popular, polivalente y versátil para ciudad y carretera.</p>
+</div>
+
+<div class="tarjeta">
+  <img src="{% static 'hobbies/img/808a7293b85f2429a2bcd1c3700e07d2.jpg' %}" alt="Música">
+  <h3>Música</h3>
+  <p>La música es el refugio del alma y el lenguaje universal que llena la copa del silencio, actuando como la banda sonora que abraza nuestras emociones.</p>
+</div>
+
+<div class="tarjeta">
+  <img src="{% static 'hobbies/img/a932c90637b9df7e9ea24b06648340f9.jpg' %}" alt="Videojuegos">
+  <h3>Videojuegos</h3>
+  <p>Los videojuegos son una metáfora de la vida misma: un camino donde enfrentamos retos, aprendemos de los errores (game over), gestionamos recursos (barra de salud/inventario) y tomamos decisiones que moldean nuestra historia.</p>
+</div>
+
+    </div>
+  </div>
+</div>
+
+</body>
+</html>

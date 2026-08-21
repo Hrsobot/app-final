@@ -1,0 +1,118 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio</title>
+    <link rel="stylesheet" href="{% static 'portafolio/stylo.css' %}">
+</head>
+<body>
+<nav class="barra-nav">
+    <a href="{% url 'menu:index' %}" class="nav-link">inicio</a>
+    <a href="#Servicios" class="nav-link">Servicios</a>
+    <a href="#SobreMi" class="nav-link">Sobre mi</a>
+    <a href="#Contacto" class="btn-registro">Contacto</a>
+</nav>
+    <h1 id="SobreMi" class="x">Mi Portafolio Web</h1>
+    <div class="seccion-principal">
+    <div class="texto">
+    <h2>Acerca de Mi</h2>
+    <p>Soy Hernan Ramírez, aprendiz del programa Análisis y Desarrollo de Software (ADSO) del SENA.
+    Me estoy formando como desarrollador y actualmente estoy enfocado en el aprendizaje de tecnologías
+    fundamentales del desarrollo web como HTML y CSS, además de fortalecer mis bases en Python.
+    Durante mi proceso de formación he desarrollado diferentes ejercicios y proyectos prácticos, como páginas web,
+    formularios interactivos, diseños de portafolio y estructuras de navegación entre páginas. Me interesa entender cómo funcionan las interfaces web y cómo organizar correctamente el diseño y la estructura de una página para que sea clara, funcional y visualmente atractiva.
+    Me considero una persona curiosa, constante y con muchas ganas de aprender, siempre buscando mejorar mis habilidades y adquirir nuevos conocimientos en programación y desarrollo de software. Mi objetivo es seguir creciendo como desarrollador y aplicar mis conocimientos en proyectos reales que aporten soluciones útiles y eficientes.</p></div>
+
+    <div class="login">
+    <div class="tarjeta">
+    <img class="foto" src="{% static 'portafolio/img/foto-perfil.jpg' %}" alt="Aprendiz Sena"/>
+    <h2 class="nombre">Hernan Ramirez</h2>
+    <p class="Descripcio">Aprendiz ADSO . ficha 3172409</p>
+    <span class="Etiqueta">HTML</span><br>
+    <span class="Etiqueta">Css</span><br>
+    <span class="Etiqueta">Python</span>
+    <button type="button" class="btn-ver">Ver mi perfil</button>
+    </div>
+    <br>
+    </div>
+    </div>
+
+<h2 id="Servicios" class="hola">nuestros servicios</h2>
+<div class="centrar">
+<section class="blog-grid">
+    <article class="blog-card">
+        <div class="card-img"></div>
+        <div class="card-body">
+            <span class="tag">python</span>
+            <h3>Desarrollo</h3>
+            <p>conocimientos en Python.</p>
+            <a href="https://github.com/Hrsobot" class="btn-leer" target="_blank">Ver mas</a>
+        </div>
+    </article>
+</section>
+<section class="blog-grid2">
+<article class="blog-card">
+        <div class="card-img2"></div>
+        <div class="card-body">
+            <span class="tag2">Django</span>
+            <h3>Desarrollo</h3>
+            <p>conocimientos en Django y bases de datos.</p>
+            <a href="https://github.com/Hrsobot" class="btn-leer" target="_blank">Ver mas</a>
+        </div>
+    </article>
+</section>
+
+<section class="blog-grid3">
+<article class="blog-card">
+        <div class="card-img3"></div>
+        <div class="card-body">
+            <span class="tag3">Css</span>
+            <h3>Desarrollo</h3>
+            <p>conocimientos en Css.</p>
+            <a href="{% url 'hobbies:index' %}" class="btn-leer">Ver mas</a>
+        </div>
+    </article>
+</section>
+</div>
+
+<div class="caja">
+<div class="tex">
+<h1 id="Contacto">Contacto</h1>
+<p>Si tienes alguna pregunta, propuesta de proyecto <br>
+o deseas trabajar conmigo, puedes enviarme un mensaje <br>
+a través del siguiente formulario o contactarme por los <br>
+medios que aparecen a continuación. Estaré atento para <br>
+responder lo más pronto posible. <br></p></div>
+
+<div class="log">
+<div class="perfil-card">
+        <div class="avatar">HR</div>
+        <h2 class="name">Hernan Ramirez</h2>
+        <p class="Rol">Dev Junior</p>
+        <hr class="divisor">
+        <p class="bio">
+            Telefono: 3114930647 <br> <br>
+            Correo: hr7994969@gmail.com
+        </p>
+        <a href="mailto:hr7994969@gmail.com" class="btn-seguir">Enviar Dm</a>
+    </div>
+</div>
+</div>
+
+    <div class="caja2">
+        <h2>Redes Sociales</h2> <br> <br>
+        <div class="Social">
+            <a href="https://www.facebook.com" class="icon facebook" target="_blank">📘</a>
+            <a href="https://www.tiktok.com/login" class="icon tik-tok" target="_blank">👤</a>
+            <a href="https://github.com/Hrsobot" class="icon git" target="_blank">🧑‍💻</a>
+            <a href="https://www.youtube.com/" class="icon yt" target="_blank">▶️</a>
+    </div>
+</div>
+<br>
+<div class="btn-hack">
+<a href="{% url 'menu:index' %}" class="btn-outline1">Volver al inicio</a>
+</div>
+</body>
+</html>

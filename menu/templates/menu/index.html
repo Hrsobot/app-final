@@ -1,0 +1,41 @@
+{% load static %}
+<!DOCTYPE html>
+{% load static %}
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hernan Ramirez · Portada</title>
+    <link rel="stylesheet" href="{% static 'menu/stylo.css' %}">
+</head>
+<body>
+    <header class="portada">
+        <div class="avatar">HR</div>
+        <h1>Hernan Ramirez</h1>
+        <p class="rol">Aprendiz ADSO · SENA · ficha 3172409</p>
+        <p class="bio">
+            Formándome como desarrollador, aprendiendo HTML, CSS y Python.
+            Fuera del código me mueven las motos, la música y los videojuegos.
+        </p>
+    </header>
+
+    <nav class="tarjetas-menu">
+        <a href="{% url 'portafolio:index' %}" class="tarjeta-menu">
+            <span class="icono">💼</span>
+            <h2>Portafolio</h2>
+            <p>Mis proyectos, habilidades y formas de contacto.</p>
+        </a>
+        <a href="{% url 'hobbies:index' %}" class="tarjeta-menu">
+            <span class="icono">🎮</span>
+            <h2>Hobbies</h2>
+            <p>Motos, música y videojuegos — lo que me apasiona fuera del código.</p>
+        </a>
+    </nav>
+
+    <footer class="pie">
+        <a href="https://github.com/Hrsobot" target="_blank">GitHub</a>
+        <span>·</span>
+        <a href="mailto:hr7994969@gmail.com">hr7994969@gmail.com</a>
+    </footer>
+</body>
+</html>

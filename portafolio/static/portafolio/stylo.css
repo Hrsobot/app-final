@@ -1,0 +1,468 @@
+.barra-nav{
+    background: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap:       wrap;
+    gap:             20px ;
+    padding:         10px 20px;
+    border-radius: 10px;
+}
+.nav-link{
+    color: #ffffff;
+    text-decoration: none;
+    padding: 18px 18px;
+    border-bottom: 3px solid transparent;
+}
+.nav-link:hover{
+    color: #fff;
+    border-bottom: 3px solid #3498db;
+}
+.nav-link.activo{
+    border-bottom: 3px solid #ffffff;
+}
+.btn-registro{
+    margin-left: auto;
+    padding: 8px 20px;
+    background: #441fca;
+    color: #fff;
+    border-radius: 15px;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.titulo{
+    margin: 0 auto;
+    text-align: center;
+    display: flex;
+}
+
+.tarjeta{
+    margin: 0 auto;
+    width: 350px;
+    padding: 30px;
+    border: 3px solid black;
+    border-radius: 12px;
+    text-align: center;
+    background: linear-gradient(#212c5c, #302f2f)
+}
+.foto{
+    display: block;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 12px;
+}
+.nombre{
+    display: block;
+    font-size: 18px;
+    margin: 0 0 6px;
+}
+.Descripcio{
+    display: block;
+    color: #64748b;
+    margin: 0 0 14px;
+}
+.Etiqueta{
+    display: block;
+    background: #3498db;
+    color: white;
+    border: 2px solid #0a0a0a;
+    padding: 10px 20px;
+    border-radius: 15px;
+    font-size: 15px;
+    margin: 0 auto;
+    width: 70px;
+    flex-direction:column ;
+    margin-bottom: 1px;
+}
+.btn-ver{
+    text-align: center;
+    display: block;
+    width: 350px;
+    height: 40px;
+    background: #3498db;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: all .2s;
+    margin: 10px;
+}
+.btn-ver:hover{
+    background: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px
+    rgba(52,152,219, .3);
+}
+
+.seccion-principal{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 50px;
+    padding-top: 10px;
+    padding-right: 40px;
+    padding-bottom: 10px;
+    padding-left: 4px;
+    background-color: #353555;
+}
+.x{
+    font-family: cursive;
+    color: rgb(7, 6, 19);
+    font-size: 40px;
+    text-align: center;
+}
+.texto{
+    font-size: 18px;
+    width: 800px;
+    padding: 8%;
+    font-family: Arial,sans-serif;
+    color: white;
+    text-align: center;
+}
+.texto h2{
+    font-size: 30px;
+    margin-bottom: 20px;
+    color: white;
+}
+.login{
+    width: 500px;
+    color: black;
+}
+
+h2{
+    font-size: 30px ;
+    text-align: center;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-bottom: 20px;
+    color: black;
+}
+.centrar{
+    display: flex;
+    justify-content: space-around;
+    background-color: #353555;
+    height: 300px;
+}
+.blog-grid{
+    align-self: flex-start;
+    gap: 15px;
+    padding: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.blog-grid2{
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+.blog-grid3{
+    align-items: flex-end;
+    gap: 15px;
+    padding: 15px;
+    max-width: 400px;
+    margin: 0 auto;
+}
+
+.blog-card{
+    justify-content: space-around;
+    align-items: center;
+    padding: 35px;
+    display: flex;
+    box-sizing: border-box;
+    width: calc(33.333% - 14px);
+    border: 3px solid #000000;
+    border-radius: 15px;
+    overflow: hidden;
+    width: 100%;
+    background: linear-gradient(#212c5c, #000000)
+}
+.card-img{
+    width: 100%;
+    height: 120px;
+    background-color: #f0ec0d;
+}
+.card-img2{
+    width: 100%;
+    height: 120px;
+    background-color: orange;
+}
+.card-img3{
+    width: 100%;
+    height: 120px;
+    background-color: #1f42dd;
+}
+
+.card-body{
+    padding: 14px 16px 18px;
+}
+
+.tag{
+    background-color: #f0ec0d;
+    color: white;
+    align-items: center;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+.tag2{
+    background-color: orange;
+    color: white;
+    align-items: center;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+.tag3{
+    background-color: #1f42dd;
+    color: white;
+    align-items: center;
+    padding: 2px 10px;
+    border-radius: 20px;
+    font-size: 11px;
+}
+
+.btn-leer{
+    display: inline-block;
+    margin-top: 20px;
+    padding: 8px 16px;
+    border-radius: 10px;
+    background-color:  #3498db;
+    color: #fff;
+    text-decoration: none;
+    font-size: 13px;
+}
+.btn-leer:hover{
+    background: #2980b9;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 8px
+    rgba(52,152,219,.3);
+}
+
+.btn-hack{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px  ;
+    margin: 20px 0;
+}
+.btn-hack a{
+    padding: 10px 20px;
+    text-decoration: none;
+    border: 2px solid;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+.btn-outline1{
+    margin: 0 auto;
+    border-color: black;
+    background: transparent;
+    color: white;
+}
+.btn-outline1:hover{
+    background-color: #000000;
+    color: white
+}
+.caja2{
+    margin: 0 auto;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+}
+.caja2 h2{
+    margin: 0 auto;
+    color: white;
+}
+.Social{
+    display: flex;
+    gap: 15px;
+    margin: 0 auto;
+    align-items: center;
+    background-position: center;
+}
+.icon{
+    align-items: center;
+    margin: 0 auto;
+    display: inline-flex;
+    justify-content: center;
+    width:50px  ;
+    height:50px  ;
+    text-decoration: none;
+    border-radius: 50%;
+    font-size: 24px;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 5px rgba(52,152,219,.2);
+}
+.icon:hover{
+    transform: translateY(-3px);
+    box-shadow: 0 4px 5px rgba(52,152,219,.2);
+    margin: 0 auto;
+}
+.facebook{
+    background-color: #0f99f5;
+    color: white;
+}
+.tik-tok{
+    background-color: #000000;
+    color: white;
+}
+.git{
+    background-color: #252626;
+    color: white;
+}
+.yt{
+    background-color: #c70e0e;
+    color: white;
+}
+
+.caja{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    gap: 50px;
+}
+.tex{
+    font-size: 20px;
+    width: 400px;
+    padding: 10%;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+.log{
+    width: 600px;
+}
+.log h2{
+    color: white;
+}
+
+.perfil-card{
+    height: 400px;
+    width: 300px;
+    padding: 20px 20px;
+    border: 3px solid black;
+    border-radius: 16px;
+    margin: 20px auto;
+    box-sizing: border-box;
+    text-align: center;
+    background: linear-gradient(#212c5c, #000000)
+}
+.avatar{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: #000000;
+    margin: 0 auto 12px;
+    line-height: 68px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #fff;
+}
+.btn-seguir{
+    display: inline-block;
+    margin-top: 14px;
+    padding: 8px 24px;
+    background: #3498db;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+body{
+    background-color: #353555;
+    color: white;
+}
+
+.hola{
+    color: white;
+    font-size: 40px;
+}
+
+@media (max-width: 768px) {
+.barra-nav {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+}
+
+.seccion-principal {
+    flex-direction: column;
+    padding: 20px;
+}
+
+.texto {
+    width: 100%;
+    padding: 20px;
+}
+
+.centrar {
+    flex-direction: column;
+    height: auto;
+}
+
+.blog-grid,
+.blog-grid2,
+.blog-grid3 {
+    width: 100%;
+    max-width: 100%;
+}
+
+.caja {
+    flex-direction: column;
+    padding: 20px;
+    gap: 20px;
+}
+
+.tex {
+    width: 100%;
+    padding: 10px;
+}
+
+.log {
+    width: 100%;
+}
+
+.tarjeta {
+    width: 90%;
+}
+
+.btn-ver {
+    width: 90%;
+}
+.login {
+  width: 100%;
+}
+
+.texto {
+  width: 100%;
+  padding: 20px;
+  font-size: 15px;
+}
+
+.Social {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.caja2 {
+  width: 100%;
+  padding: 20px;
+}
+
+.perfil-card {
+  width: 90%;
+}
+
+.btn-ver {
+  width: 100%;
+  box-sizing: border-box;
+  margin: 10px 0;
+}
+}
